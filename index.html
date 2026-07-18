@@ -12,78 +12,74 @@
         <div class="nav-container">
             <div class="logo">我的主页</div>
             <ul class="nav-menu">
-                <li><a href="#home">首页</a></li>
                 <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
                 <li><a href="#contact">联系方式</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- 主要内容 -->
-    <main>
-        <!-- 首页部分 -->
-        <section id="home" class="hero">
+    <main class="container">
+        <!-- 头像和自我介绍区域 -->
+        <section id="about" class="hero">
             <div class="hero-content">
+                <img src="https://via.placeholder.com/200" alt="头像" class="avatar">
                 <h1>欢迎来到我的主页</h1>
-                <p>一个充满想象的开发者</p>
+                <p class="intro">你好！我是一名开发者，热爱编程和学习新技术。这是我的个人主页，欢迎了解更多关于我的信息。</p>
+                <p class="sub-intro">专注于全栈开发，熟悉 JavaScript、Python 等语言。希望通过代码创造有趣的项目。</p>
             </div>
         </section>
 
-        <!-- 关于我部分 -->
-        <section id="about" class="about">
-            <div class="container">
-                <div class="about-content">
-                    <!-- 头像 -->
-                    <div class="avatar-container">
-                        <img src="https://avatars.githubusercontent.com/u/131838880?v=4" alt="个人头像" class="avatar">
-                    </div>
-
-                    <!-- 自我介绍 -->
-                    <div class="intro-text">
-                        <h2>关于我</h2>
-                        <p>
-                            你好！我是一个热爱编程和开源的开发者。
-                            喜欢通过代码解决实际问题，持续学习新技术。
-                            在这个主页上，你可以了解更多关于我的信息。
-                        </p>
-                        <p>
-                            我对 Web 开发、开源项目充满热情。
-                            欢迎和我交流技术想法和项目合作！
-                        </p>
-                    </div>
+        <!-- 项目展示区域 -->
+        <section id="projects" class="projects">
+            <h2>我的项目</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>项目 1</h3>
+                    <p>简单的项目描述</p>
+                    <a href="#" class="project-link">查看项目</a>
+                </div>
+                <div class="project-card">
+                    <h3>项目 2</h3>
+                    <p>简单的项目描述</p>
+                    <a href="#" class="project-link">查看项目</a>
+                </div>
+                <div class="project-card">
+                    <h3>项目 3</h3>
+                    <p>简单的项目描述</p>
+                    <a href="#" class="project-link">查看项目</a>
                 </div>
             </div>
         </section>
 
-        <!-- 联系方式部分 -->
+        <!-- 联系方式区域 -->
         <section id="contact" class="contact">
-            <div class="container">
-                <h2>联系我</h2>
-                <div class="contact-links">
-                    <a href="https://github.com/OUYANGZIMO" class="contact-link" target="_blank">
-                        <span class="icon">📱</span>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="mailto:your-email@example.com" class="contact-link">
-                        <span class="icon">✉️</span>
-                        <span>邮箱</span>
-                    </a>
-                    <a href="https://twitter.com/yourhandle" class="contact-link" target="_blank">
-                        <span class="icon">🐦</span>
-                        <span>Twitter</span>
-                    </a>
-                    <a href="https://linkedin.com/in/yourprofile" class="contact-link" target="_blank">
-                        <span class="icon">💼</span>
-                        <span>LinkedIn</span>
-                    </a>
-                </div>
+            <h2>联系我</h2>
+            <div class="contact-methods">
+                <a href="mailto:your-email@example.com" class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <span>邮箱</span>
+                </a>
+                <a href="https://github.com/OUYANGZIMO" target="_blank" class="contact-item">
+                    <span class="contact-icon">🐙</span>
+                    <span>GitHub</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">💼</span>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <span class="contact-icon">🐦</span>
+                    <span>Twitter</span>
+                </a>
             </div>
         </section>
     </main>
 
     <!-- 页脚 -->
-    <footer>
-        <p>&copy; 2026 我的主页. 保留所有权利。</p>
+    <footer class="footer">
+        <p>&copy; 2026 OUYANG ZIMO. 保留所有权利。</p>
     </footer>
 </body>
 </html>
